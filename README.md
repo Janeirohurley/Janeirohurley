@@ -344,6 +344,26 @@ Whether it's engineering collaboration, open-source contributions, architecture 
   <a href="https://comlab-burundi.com">ComLab</a>
 </p>
 
+### Find Me Online
+
+Verified accounts — the same handle, <code>@janeirohurley</code>, everywhere.
+
+<p align="center">
+  <a href="https://x.com/janeirohurley"><img alt="X" src="https://img.shields.io/badge/X-@janeirohurley-000000?style=flat-square&logo=x&logoColor=white"></a>
+  <a href="https://dev.to/janeirohurley"><img alt="DEV Community" src="https://img.shields.io/badge/DEV-janeirohurley-0A0A0A?style=flat-square&logo=devdotto&logoColor=white"></a>
+  <a href="https://www.npmjs.com/~janeirohurley"><img alt="npm" src="https://img.shields.io/badge/npm-~janeirohurley-CB3837?style=flat-square&logo=npm&logoColor=white"></a>
+  <a href="https://www.facebook.com/janeirohurley.dev"><img alt="Facebook" src="https://img.shields.io/badge/Facebook-janeirohurley.dev-1877F2?style=flat-square&logo=facebook&logoColor=white"></a>
+  <a href="https://www.instagram.com/janeirohurley"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-@janeirohurley-E4405F?style=flat-square&logo=instagram&logoColor=white"></a>
+</p>
+
+| Platform | Profile | What you'll find |
+|---|---|---|
+| X | [@janeirohurley](https://x.com/janeirohurley) | Updates on what I'm building |
+| DEV Community | [janeirohurley](https://dev.to/janeirohurley) | Technical writing |
+| npm | [~janeirohurley](https://www.npmjs.com/~janeirohurley) | Published packages, e.g. [@janeirohurley/full-axios-client](https://www.npmjs.com/package/@janeirohurley/full-axios-client) |
+| Facebook | [janeirohurley.dev](https://www.facebook.com/janeirohurley.dev) | Developer page |
+| Instagram | [@janeirohurley](https://www.instagram.com/janeirohurley) | Behind the scenes |
+
 ---
 
 <a name="français"></a>
