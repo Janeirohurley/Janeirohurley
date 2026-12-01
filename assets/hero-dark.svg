@@ -1,133 +1,37 @@
-<svg xmlns="http://www.w3.org/2000/svg"
- width="1200"
- height="320"
- viewBox="0 0 1200 320"
- role="img"
- aria-labelledby="title desc">
-
-<title id="title">Janeiro Hurley — Software Engineer</title>
-<desc id="desc">A concise introduction to Janeiro Hurley's software engineering work.</desc>
-
-
-<rect width="1200" height="320" fill="#17191C"/>
-
-<path d="M48 38H1152"
-      stroke="#3A3E43"
-      stroke-width="1"/>
-
-<text x="50" y="70"
-      fill="#A7A69F"
-      font-family="'Courier New', Courier, monospace"
-      font-size="12"
-      letter-spacing="2">
-INDEPENDENT SOFTWARE ENGINEERING / BURUNDI
-</text>
-
-<text x="48" y="151"
-      fill="#F0EEE8"
-      font-family="Arial, Helvetica, sans-serif"
-      font-size="62"
-      font-weight="700"
-      letter-spacing="-2">
-JANEIRO HURLEY
-</text>
-
-<text x="51" y="190"
-      fill="#9BB7FF"
-      font-family="'Courier New', Courier, monospace"
-      font-size="16"
-      letter-spacing="2">
-SOFTWARE ENGINEER
-</text>
-
-<text x="51" y="225"
-      fill="#A7A69F"
-      font-family="Arial, Helvetica, sans-serif"
-      font-size="17">
-I build web, mobile and real-time products —
-</text>
-
-<text x="51" y="250"
-      fill="#A7A69F"
-      font-family="Arial, Helvetica, sans-serif"
-      font-size="17">
-from application architecture to production infrastructure.
-</text>
-
-<text x="51" y="287"
-      fill="#747A82"
-      font-family="'Courier New', Courier, monospace"
-      font-size="12">
-FULL-STACK / DISTRIBUTED SYSTEMS / MOBILE / INFRASTRUCTURE
-</text>
-
-<!-- System architecture sketch -->
-
-<path d="M790 91H1128M790 91V265M1128 91V265"
-      fill="none"
-      stroke="#3A3E43"
-      stroke-width="1"/>
-
-<text x="790" y="75"
-      fill="#747A82"
-      font-family="'Courier New', Courier, monospace"
-      font-size="11"
-      letter-spacing="1.5">
-SYSTEMS I WORK ON
-</text>
-
-<rect x="824" y="112"
-      width="270"
-      height="43"
-      fill="#1E2125"
-      stroke="#3A3E43"/>
-
-<text x="842" y="139"
-      fill="#F0EEE8"
-      font-family="'Courier New', Courier, monospace"
-      font-size="13">
-01 / APPLICATIONS
-</text>
-
-<path d="M959 155V178M951 171L959 179L967 171"
-      fill="none"
-      stroke="#9BB7FF"
-      stroke-width="1.5"/>
-
-<rect x="824" y="181"
-      width="270"
-      height="43"
-      fill="#1E2125"
-      stroke="#3A3E43"/>
-
-<text x="842" y="208"
-      fill="#F0EEE8"
-      font-family="'Courier New', Courier, monospace"
-      font-size="13">
-02 / SERVICES &amp; DATA
-</text>
-
-<path d="M959 224V247M951 240L959 248L967 240"
-      fill="none"
-      stroke="#9BB7FF"
-      stroke-width="1.5"/>
-
-<rect x="824" y="250"
-      width="270"
-      height="28"
-      fill="#9BB7FF"/>
-
-<text x="842" y="269"
-      fill="#17191C"
-      font-family="'Courier New', Courier, monospace"
-      font-size="11"
-      font-weight="700">
-03 / PRODUCTION
-</text>
-
-<path d="M48 305H1152"
-      stroke="#3A3E43"
-      stroke-width="1"/>
-
-
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="t d">
+<title id="t">Janeiro Hurley — Software Engineer</title>
+<desc id="d">Full-Stack Engineering, Distributed Systems, Mobile and Infrastructure. Burundi, East Africa.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#111a2e"/></linearGradient>
+  <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3b82f6"/><stop offset="1" stop-color="#22d3ee"/></linearGradient>
+  <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#1e2a44" stroke-width="1" opacity=".55"/></pattern>
+  <radialGradient id="glow" cx=".82" cy=".35" r=".45"><stop offset="0" stop-color="#3b82f6" stop-opacity=".35"/><stop offset="1" stop-color="#3b82f6" stop-opacity="0"/></radialGradient>
+  <style>
+    .pulse { animation: pulse 4s ease-in-out infinite; transform-origin: 980px 140px; }
+    .orbit { animation: spin 24s linear infinite; transform-origin: 980px 150px; }
+    .blink { animation: blink 1.2s steps(2) infinite; }
+    @keyframes pulse { 0%,100% { opacity: .55 } 50% { opacity: 1 } }
+    @keyframes spin { to { transform: rotate(360deg) } }
+    @keyframes blink { 50% { opacity: 0 } }
+    @media (prefers-reduced-motion: reduce) { .pulse, .orbit, .blink { animation: none } }
+  </style>
+</defs>
+<rect width="1200" height="320" rx="20" fill="url(#bg)"/>
+<rect width="1200" height="320" rx="20" fill="url(#grid)"/>
+<rect width="1200" height="320" rx="20" fill="url(#glow)" class="pulse"/>
+<g class="orbit" fill="none" stroke="#3b82f6" stroke-opacity=".5">
+  <circle cx="980" cy="150" r="92" stroke-dasharray="4 10"/>
+  <circle cx="980" cy="150" r="58"/>
+  <circle cx="1072" cy="150" r="7" fill="#22d3ee" stroke="none"/>
+  <circle cx="922" cy="150" r="5" fill="#3b82f6" stroke="none"/>
+</g>
+<g transform="translate(980 150)" fill="none" stroke="#e6edf7" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M-26 -16 L-42 0 L-26 16"/><path d="M26 -16 L42 0 L26 16"/><path d="M8 -24 L-8 24" stroke="#22d3ee"/>
+</g>
+<text x="72" y="92" fill="#3b82f6" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="16" letter-spacing="3">&gt; hello, world<tspan class="blink" fill="#22d3ee">_</tspan></text>
+<text x="70" y="160" fill="#e6edf7" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="64" font-weight="800" letter-spacing="2">JANEIRO HURLEY</text>
+<rect x="72" y="178" width="140" height="4" rx="2" fill="url(#ac)"/>
+<text x="72" y="216" fill="#e6edf7" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="700" letter-spacing="6">SOFTWARE ENGINEER</text>
+<text x="72" y="252" fill="#93a4bf" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="18">Full-Stack Engineering  ·  Distributed Systems  ·  Mobile  ·  Infrastructure</text>
+<text x="72" y="284" fill="#93a4bf" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="14">◉ Burundi, East Africa</text>
 </svg>

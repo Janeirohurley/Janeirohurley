@@ -1,237 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg"
- width="1200"
- height="330"
- viewBox="0 0 1200 330"
- role="img"
- aria-labelledby="title desc">
-
-<title id="title">Engineering practice</title>
-<desc id="desc">Six areas of software engineering practice and their supporting technologies.</desc>
-
-<rect width="1200" height="330" fill="#F2F0EA"/>
-<text x="0" y="25"
-      fill="#62645F"
-      font-family="'Courier New', Courier, monospace"
-      font-size="12"
-      letter-spacing="2">
-ENGINEERING PRACTICE
-</text>
-<path d="M0 42H1200" stroke="#C9C6BD"/>
-<g transform="translate(0 62)">
-
-<text x="0" y="16"
-      fill="#A34E32"
-      font-family="'Courier New', Courier, monospace"
-      font-size="12">
-01
-</text>
-
-<text x="38" y="17"
-      fill="#202226"
-      font-family="Arial, Helvetica, sans-serif"
-      font-size="19"
-      font-weight="700">
-Backend engineering
-</text>
-
-<text x="38" y="47"
-      fill="#244FAD"
-      font-family="'Courier New', Courier, monospace"
-      font-size="12">
-Django / DRF / Node.js
-</text>
-
-<text x="38" y="75"
-      fill="#62645F"
-      font-family="Arial, Helvetica, sans-serif"
-      font-size="13">
-APIs, domain logic, data and access control
-</text>
-
-<path d="M0 96H370"
-      stroke="#C9C6BD"/>
-
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="288" viewBox="0 0 1200 288" role="img" aria-labelledby="t">
+<title id="t">Engineering specializations: Backend Engineering, Frontend Engineering, Mobile Engineering, Real-Time Systems, Infrastructure &amp; DevOps, AI &amp; Developer Tooling</title>
+<g transform="translate(0 0)">
+  <rect width="392" height="132" rx="14" fill="#ffffff" stroke="#d7e1ef"/>
+  <rect x="22" y="24" width="48" height="48" rx="12" fill="#eef3fb"/>
+  <g transform="translate(46 48)" fill="none" stroke="#1d4ed8" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><rect x="-14" y="-14" width="28" height="11" rx="3"/><rect x="-14" y="3" width="28" height="11" rx="3"/><circle cx="-8" cy="-8.5" r="1.6" fill="#1d4ed8"/><circle cx="-8" cy="8.5" r="1.6" fill="#1d4ed8"/></g>
+  <text x="88" y="46" fill="#0b1220" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700">Backend Engineering</text>
+  <text x="88" y="70" fill="#1d4ed8" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="13">Django · DRF · Node.js APIs</text>
+  <text x="22" y="108" fill="#475569" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="15">Auth, permissions, data models</text>
+</g><g transform="translate(404 0)">
+  <rect width="392" height="132" rx="14" fill="#ffffff" stroke="#d7e1ef"/>
+  <rect x="22" y="24" width="48" height="48" rx="12" fill="#eef3fb"/>
+  <g transform="translate(46 48)" fill="none" stroke="#1d4ed8" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><rect x="-15" y="-13" width="30" height="26" rx="4"/><path d="M-15 -4H15M-4 -4V13"/></g>
+  <text x="88" y="46" fill="#0b1220" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700">Frontend Engineering</text>
+  <text x="88" y="70" fill="#1d4ed8" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="13">React · TypeScript · Vite</text>
+  <text x="22" y="108" fill="#475569" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="15">Fast, accessible product UIs</text>
+</g><g transform="translate(808 0)">
+  <rect width="392" height="132" rx="14" fill="#ffffff" stroke="#d7e1ef"/>
+  <rect x="22" y="24" width="48" height="48" rx="12" fill="#eef3fb"/>
+  <g transform="translate(46 48)" fill="none" stroke="#1d4ed8" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><rect x="-9" y="-16" width="18" height="32" rx="4"/><path d="M-3 11H3"/></g>
+  <text x="88" y="46" fill="#0b1220" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700">Mobile Engineering</text>
+  <text x="88" y="70" fill="#1d4ed8" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="13">Flutter · Kotlin · Expo</text>
+  <text x="22" y="108" fill="#475569" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="15">One API, native-feeling apps</text>
+</g><g transform="translate(0 144)">
+  <rect width="392" height="132" rx="14" fill="#ffffff" stroke="#d7e1ef"/>
+  <rect x="22" y="24" width="48" height="48" rx="12" fill="#eef3fb"/>
+  <g transform="translate(46 48)" fill="none" stroke="#1d4ed8" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M3 -16 L-9 3 H1 L-3 16 L9 -3 H-1 Z"/></g>
+  <text x="88" y="46" fill="#0b1220" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700">Real-Time Systems</text>
+  <text x="88" y="70" fill="#1d4ed8" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="13">Centrifugo · LiveKit · Colyseus</text>
+  <text x="22" y="108" fill="#475569" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="15">Presence, calls, multiplayer</text>
+</g><g transform="translate(404 144)">
+  <rect width="392" height="132" rx="14" fill="#ffffff" stroke="#d7e1ef"/>
+  <rect x="22" y="24" width="48" height="48" rx="12" fill="#eef3fb"/>
+  <g transform="translate(46 48)" fill="none" stroke="#1d4ed8" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M-12 9 H11 A7 7 0 0 0 9 -5 A10 10 0 0 0 -10 -2 A6 6 0 0 0 -12 9 Z"/></g>
+  <text x="88" y="46" fill="#0b1220" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700">Infrastructure &amp; DevOps</text>
+  <text x="88" y="70" fill="#1d4ed8" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="13">Docker · Nginx · CI/CD</text>
+  <text x="22" y="108" fill="#475569" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="15">Linux servers, production deploys</text>
+</g><g transform="translate(808 144)">
+  <rect width="392" height="132" rx="14" fill="#ffffff" stroke="#d7e1ef"/>
+  <rect x="22" y="24" width="48" height="48" rx="12" fill="#eef3fb"/>
+  <g transform="translate(46 48)" fill="none" stroke="#1d4ed8" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"><path d="M0 -15 L3 -3 L15 0 L3 3 L0 15 L-3 3 L-15 0 L-3 -3 Z"/></g>
+  <text x="88" y="46" fill="#0b1220" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="19" font-weight="700">AI &amp; Developer Tooling</text>
+  <text x="88" y="70" fill="#1d4ed8" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="13">Agents · npm libraries</text>
+  <text x="22" y="108" fill="#475569" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="15">Automation and reusable tools</text>
 </g>
-
-<g transform="translate(408 62)">
-
-<text x="0" y="16"
-      fill="#A34E32"
-      font-family="'Courier New', Courier, monospace"
-      font-size="12">
-02
-</text>
-
-<text x="38" y="17"
-      fill="#202226"
-      font-family="Arial, Helvetica, sans-serif"
-      font-size="19"
-      font-weight="700">
-Frontend engineering
-</text>
-
-<text x="38" y="47"
-      fill="#244FAD"
-      font-family="'Courier New', Courier, monospace"
-      font-size="12">
-React / TypeScript / Vite
-</text>
-
-<text x="38" y="75"
-      fill="#62645F"
-      font-family="Arial, Helvetica, sans-serif"
-      font-size="13">
-Product interfaces and application workflows
-</text>
-
-<path d="M0 96H370"
-      stroke="#C9C6BD"/>
-
-</g>
-
-<g transform="translate(816 62)">
-
-<text x="0" y="16"
-      fill="#A34E32"
-      font-family="'Courier New', Courier, monospace"
-      font-size="12">
-03
-</text>
-
-<text x="38" y="17"
-      fill="#202226"
-      font-family="Arial, Helvetica, sans-serif"
-      font-size="19"
-      font-weight="700">
-Mobile development
-</text>
-
-<text x="38" y="47"
-      fill="#244FAD"
-      font-family="'Courier New', Courier, monospace"
-      font-size="12">
-Flutter / Dart / Android
-</text>
-
-<text x="38" y="75"
-      fill="#62645F"
-      font-family="Arial, Helvetica, sans-serif"
-      font-size="13">
-Cross-platform apps with native-feeling UX
-</text>
-
-<path d="M0 96H370"
-      stroke="#C9C6BD"/>
-
-</g>
-
-<g transform="translate(0 194)">
-
-<text x="0" y="16"
-      fill="#A34E32"
-      font-family="'Courier New', Courier, monospace"
-      font-size="12">
-04
-</text>
-
-<text x="38" y="17"
-      fill="#202226"
-      font-family="Arial, Helvetica, sans-serif"
-      font-size="19"
-      font-weight="700">
-Real-time systems
-</text>
-
-<text x="38" y="47"
-      fill="#244FAD"
-      font-family="'Courier New', Courier, monospace"
-      font-size="12">
-Centrifugo / LiveKit / Colyseus
-</text>
-
-<text x="38" y="75"
-      fill="#62645F"
-      font-family="Arial, Helvetica, sans-serif"
-      font-size="13">
-Messaging, presence, calls and multiplayer
-</text>
-
-<path d="M0 96H370"
-      stroke="#C9C6BD"/>
-
-</g>
-
-<g transform="translate(408 194)">
-
-<text x="0" y="16"
-      fill="#A34E32"
-      font-family="'Courier New', Courier, monospace"
-      font-size="12">
-05
-</text>
-
-<text x="38" y="17"
-      fill="#202226"
-      font-family="Arial, Helvetica, sans-serif"
-      font-size="19"
-      font-weight="700">
-Infrastructure
-</text>
-
-<text x="38" y="47"
-      fill="#244FAD"
-      font-family="'Courier New', Courier, monospace"
-      font-size="12">
-Linux / Docker / Nginx
-</text>
-
-<text x="38" y="75"
-      fill="#62645F"
-      font-family="Arial, Helvetica, sans-serif"
-      font-size="13">
-Self-hosted services and production delivery
-</text>
-
-<path d="M0 96H370"
-      stroke="#C9C6BD"/>
-
-</g>
-
-<g transform="translate(816 194)">
-
-<text x="0" y="16"
-      fill="#A34E32"
-      font-family="'Courier New', Courier, monospace"
-      font-size="12">
-06
-</text>
-
-<text x="38" y="17"
-      fill="#202226"
-      font-family="Arial, Helvetica, sans-serif"
-      font-size="19"
-      font-weight="700">
-Developer tooling
-</text>
-
-<text x="38" y="47"
-      fill="#244FAD"
-      font-family="'Courier New', Courier, monospace"
-      font-size="12">
-TypeScript / Python / AI agents
-</text>
-
-<text x="38" y="75"
-      fill="#62645F"
-      font-family="Arial, Helvetica, sans-serif"
-      font-size="13">
-Automation, libraries and engineering tools
-</text>
-
-<path d="M0 96H370"
-      stroke="#C9C6BD"/>
-
-</g>
-
-
 </svg>
