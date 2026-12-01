@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="120" viewBox="0 0 1200 120" role="img" aria-labelledby="t">
+<title id="t">Building software. Solving problems. Engineering possibilities.</title>
+<defs><linearGradient id="a" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#3b82f6" stop-opacity="0"/><stop offset=".5" stop-color="#3b82f6"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/></linearGradient></defs>
+<rect x="300" y="18" width="600" height="2" fill="url(#a)"/>
+<text x="600" y="66" text-anchor="middle" fill="#e6edf7" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="22" font-weight="600">Building software. Solving problems. Engineering possibilities.</text>
+<text x="600" y="98" text-anchor="middle" fill="#93a4bf" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="14">— from Burundi, East Africa —</text>
+</svg>
